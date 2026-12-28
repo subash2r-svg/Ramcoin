@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100d08">
+<meta name="description" content="RAMCOIN — inspired by timeless values, imagined for tomorrow. Explore the vision, roadmap and community concept.">
+<title>RAMCOIN — Inspired by Shree Ram. Built for the Future.</title>
+<style>
+:root{--bg:#0c0a07;--panel:#151109;--panel2:#1d170d;--gold:#e8bd62;--gold2:#f7df9c;--muted:#b9ad96;--line:rgba(232,189,98,.22);--white:#fff8e9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#3a2810 0,transparent 42%),var(--bg);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(12,10,7,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;letter-spacing:.15em;color:var(--gold);font-size:1.25rem}.brand small{display:block;font-size:.55rem;letter-spacing:.28em;color:var(--muted);font-weight:600}
+nav{display:flex;align-items:center;gap:25px;color:#dfd2b8;font-size:.88rem}nav a:hover{color:var(--gold2)}.nav-cta,.btn{border:1px solid var(--gold);padding:10px 17px;border-radius:4px;color:#171006;background:linear-gradient(135deg,var(--gold2),#bd8735);font-weight:800;letter-spacing:.04em}
+.menu{display:none;background:none;border:1px solid var(--line);color:var(--gold);padding:8px 11px;border-radius:4px}
+.hero{padding:88px 0 76px;min-height:660px;display:grid;grid-template-columns:1.05fr .95fr;gap:35px;align-items:center}
+.eyebrow{color:var(--gold);font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;font-weight:800}
+h1{font-family:Georgia,serif;font-size:clamp(3.1rem,7vw,6.5rem);line-height:.98;letter-spacing:-.045em;margin:18px 0 22px;font-weight:500}
+h1 span,.gold{color:var(--gold)}.lead{max-width:560px;color:#d0c3aa;font-size:1.08rem}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn.secondary{background:transparent;color:var(--gold2);border-color:var(--line)}
+.note{color:#92846b;font-size:.77rem;margin-top:22px}
+.coin-stage{position:relative;display:grid;place-items:center;min-height:440px}.halo{position:absolute;width:min(410px,90%);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(229,177,73,.23),rgba(229,177,73,.04) 52%,transparent 70%);filter:blur(8px)}
+.coin{width:min(360px,82vw);aspect-ratio:1;border-radius:50%;position:relative;display:grid;place-items:center;text-align:center;padding:30px;background:radial-gradient(circle at 35% 25%,#f8dfa0,#bd842b 28%,#50320d 55%,#e7b64f 73%,#59390e 83%,#dca94a 88%,#4a2d0b);box-shadow:0 24px 80px #000,0 0 55px rgba(226,177,78,.22),inset 0 0 0 7px #8e5d1a,inset 0 0 0 11px #f3d17d,inset 0 0 0 15px #70450e}
+.coin:before{content:"";position:absolute;inset:22px;border:2px solid rgba(72,43,7,.75);border-radius:50%;box-shadow:inset 0 0 0 4px rgba(255,226,151,.35)}
+.coin-inner{position:relative;color:#382307;text-shadow:0 1px 0 #ffe7a4}.coin-symbol{font-family:Georgia,serif;font-size:5rem;line-height:1.1;font-weight:bold}.coin-title{font-family:Georgia,serif;font-size:1.45rem;letter-spacing:.16em;font-weight:bold}.coin-sub{font-size:.58rem;letter-spacing:.22em;margin-top:10px}
+.coin-top{position:absolute;top:44px;left:0;right:0;font-size:.65rem;letter-spacing:.22em;color:#3d2608;font-weight:900}
+.coin-bottom{position:absolute;bottom:43px;left:0;right:0;font-size:.62rem;letter-spacing:.18em;color:#3d2608;font-weight:900}
+section{padding:82px 0;border-top:1px solid rgba(232,189,98,.12)}.section-head{text-align:center;max-width:720px;margin:0 auto 42px}.section-head h2{font:500 clamp(2.2rem,4vw,3.5rem)/1.1 Georgia,serif;margin:10px 0 14px}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(145deg,rgba(37,28,14,.9),rgba(17,14,9,.95));border:1px solid var(--line);padding:25px;border-radius:8px}.card .icon{font-size:1.6rem;color:var(--gold)}.card h3{font:500 1.35rem Georgia,serif;color:var(--gold2);margin:12px 0 8px}.card p{color:var(--muted);font-size:.94rem;margin:0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.quote{font:500 clamp(2rem,4vw,3.6rem)/1.12 Georgia,serif;color:var(--gold2)}.split p{color:var(--muted)}
+.pillars{display:grid;gap:12px}.pillar{padding:16px 18px;border-left:2px solid var(--gold);background:#171209;color:#e9ddc5}.pillar b{color:var(--gold)}
+.roadmap{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.phase{border-top:2px solid var(--gold);padding:20px 16px;background:linear-gradient(180deg,#1b150b,transparent)}.phase small{color:var(--gold);letter-spacing:.14em;font-weight:800}.phase h3{font:500 1.3rem Georgia,serif;margin:9px 0}.phase p{font-size:.9rem;color:var(--muted)}
+.tokenbox{max-width:780px;margin:auto;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#151109}.tokenrow{display:flex;justify-content:space-between;gap:20px;padding:17px 21px;border-bottom:1px solid rgba(232,189,98,.12)}.tokenrow:last-child{border:0}.tokenrow span:first-child{color:var(--muted)}.tokenrow strong{color:var(--gold2);text-align:right}
+.banner{text-align:center;background:radial-gradient(ellipse at center,#3b2810 0,transparent 68%);padding:65px 20px}.banner h2{font:500 clamp(2.3rem,5vw,4.4rem)/1.1 Georgia,serif;margin:12px 0}.banner p{color:var(--muted);max-width:650px;margin:0 auto 25px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:#93866e;font-size:.8rem}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.disclaimer{max-width:780px;margin-top:15px}
+@media(max-width:800px){nav{display:none;position:absolute;top:76px;left:0;right:0;background:#100d08;padding:20px;flex-direction:column;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero{grid-template-columns:1fr;padding-top:65px;text-align:center}.lead{margin:auto}.actions{justify-content:center}.coin-stage{min-height:380px}.grid{grid-template-columns:1fr}.split{grid-template-columns:1fr}.roadmap{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.wrap{width:min(100% - 28px,1120px)}.roadmap{grid-template-columns:1fr}.coin{width:290px}.coin-symbol{font-size:4rem}.hero{padding-bottom:45px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#home">RAMCOIN<small>THE DIGITAL VISION</small></a>
+<nav id="nav"><a href="#about">About</a><a href="#vision">Vision</a><a href="#roadmap">Roadmap</a><a href="#token">Token</a><a href="#community">Community</a></nav>
+<a class="nav-cta" href="#vision">EXPLORE THE VISION</a><button class="menu" id="menu" aria-label="Toggle navigation">☰</button></div></header>
+<main>
+<section class="wrap hero" id="home" style="border:0">
+<div><div class="eyebrow">A new digital vision</div><h1>Inspired by<br><span>Shree Ram.</span><br>Built for the<br>Future.</h1>
+<p class="lead">A concept for a community-led digital ecosystem inspired by timeless values and the possibilities of blockchain innovation.</p>
+<div class="actions"><a class="btn" href="#about">DISCOVER RAMCOIN</a><a class="btn secondary" href="#roadmap">VIEW THE ROADMAP</a></div>
+<p class="note">An early-stage concept. No token sale or exchange listing is being represented here.</p></div>
+<div class="coin-stage"><div class="halo"></div><div class="coin"><div class="coin-top">॥ श्री राम ॥ • DHARMA • COURAGE</div><div class="coin-inner"><div class="coin-symbol">राम</div><div class="coin-title">RAMCOIN</div><div class="coin-sub">INSPIRED BY TIMELESS VALUES</div></div><div class="coin-bottom">TRUTH • TRUST • TOMORROW</div></div></div>
+</section>
+<section id="about"><div class="wrap"><div class="section-head"><div class="eyebrow">About the concept</div><h2>Tradition meets tomorrow.</h2><p>RAMCOIN brings an Indian-inspired identity to a forward-looking digital project concept. Its foundation is a vision—not a promise of returns.</p></div>
+<div class="grid"><article class="card"><div class="icon">✧</div><h3>Inspired by Values</h3><p>Draws inspiration from the ideals associated with Shree Ram: integrity, courage, responsibility and compassion.</p></article><article class="card"><div class="icon">⌘</div><h3>Technology First</h3><p>Explores how transparent, open blockchain networks may support useful digital experiences.</p></article><article class="card"><div class="icon">◎</div><h3>Community Led</h3><p>Designed around thoughtful participation, clear communication and a welcoming global community.</p></article></div></div></section>
+<section id="vision"><div class="wrap split"><div><div class="eyebrow">Our north star</div><div class="quote">“Ancient values. Bold ideas. A future built together.”</div><p>We imagine a digital ecosystem where cultural inspiration and responsible innovation can coexist. The project will earn trust through openness, careful development and clear communication.</p></div><div class="pillars"><div class="pillar"><b>01 / Integrity</b><br>Be clear about what exists—and what is still being built.</div><div class="pillar"><b>02 / Innovation</b><br>Explore useful technology with security and usability in mind.</div><div class="pillar"><b>03 / Community</b><br>Listen, learn and build with people, not just for them.</div><div class="pillar"><b>04 / Responsibility</b><br>Put transparency and user protection before hype.</div></div></div></section>
+<section id="roadmap"><div class="wrap"><div class="section-head"><div class="eyebrow">The journey ahead</div><h2>A roadmap with room to grow.</h2><p>These are proposed stages, not completed milestones or guaranteed delivery dates.</p></div><div class="roadmap">
+<div class="phase"><small>PHASE 01</small><h3>Foundation</h3><p>Define the mission, identity, governance principles and project documentation.</p></div>
+<div class="phase"><small>PHASE 02</small><h3>Research</h3><p>Evaluate blockchain options, token design, legal requirements and security needs.</p></div>
+<div class="phase"><small>PHASE 03</small><h3>Build & Review</h3><p>Develop a prototype, publish technical details and arrange independent review before any launch.</p></div>
+<div class="phase"><small>PHASE 04</small><h3>Community Growth</h3><p>Consider a public launch only after readiness, compliance and transparent disclosures.</p></div>
+</div></div></section>
+<section id="token"><div class="wrap"><div class="section-head"><div class="eyebrow">Token information</div><h2>Details will be published transparently.</h2><p>RAMCOIN is currently presented as a website and branding concept. No live token details are available yet.</p></div>
+<div class="tokenbox"><div class="tokenrow"><span>Project name</span><strong>RAMCOIN</strong></div><div class="tokenrow"><span>Proposed ticker</span><strong>RAM — subject to availability</strong></div><div class="tokenrow"><span>Blockchain</span><strong>Not selected</strong></div><div class="tokenrow"><span>Contract address</span><strong>Not deployed</strong></div><div class="tokenrow"><span>Total supply / tokenomics</span><strong>To be determined</strong></div><div class="tokenrow"><span>Trading / exchange status</span><strong>Not launched or listed</strong></div></div></div></section>
+<section id="community"><div class="wrap banner"><div class="eyebrow">Be part of the conversation</div><h2>One vision. A thoughtful community.</h2><p>Follow the project as its identity, technology choices and plans take shape. Official community links will be added after they are created and verified.</p><a class="btn" href="mailto:hello@ramcoin.example?subject=RAMCOIN%20Project%20Enquiry">CONTACT THE PROJECT</a></div></section>
+</main>
+<footer><div class="wrap"><div class="foot"><a class="brand" href="#home">RAMCOIN</a><span>© 2026 RAMCOIN concept. All rights reserved.</span><a href="#home">Back to top ↑</a></div>
+<p class="disclaimer">Important: This website describes an early-stage concept and is for informational purposes only. RAMCOIN is not represented as an existing, deployed or tradable cryptocurrency. Nothing here is an offer, solicitation, investment recommendation or promise of profit. Any future token launch would require appropriate technical, legal, regulatory and security review. The project is not affiliated with or endorsed by any religious institution or public authority.</p></div></footer>
+<script>const menu=document.getElementById('menu'),nav=document.getElementById('nav');menu.addEventListener('click',()=>nav.classList.toggle('open'));nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));</script>
+</body></html>
